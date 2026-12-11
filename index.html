@@ -247,6 +247,25 @@ input,[contenteditable]{cursor:text!important}
 @media (max-width:760px){.list{position:relative}
 #root .list{justify-content:flex-start;min-height:0;padding:calc((100dvh - 113px)*.45) 0 calc((100dvh - 113px)*.6)}}
 </style>
+<style>
+.nav #n0:hover{color:var(--fg)}
+.nav #n0:hover .b{opacity:1}
+.nav #n0:hover .r{opacity:0}
+.nav:has(a.lg:hover) #n0{color:var(--fg)}
+.nav:has(a.lg:hover) #n0 .b{opacity:1}
+.nav:has(a.lg:hover) #n0 .r{opacity:0}
+.so .nav a.lg .l2{opacity:1}
+.so .nav a.lg .l1{opacity:0}
+#root .nav #n0{margin-top:14px;margin-bottom:-14px}
+@media (max-width:760px){
+#root .nav{display:flex;flex-wrap:wrap;align-content:flex-start;column-gap:12px}
+#root .nav a.lg{flex:0 0 100%}
+#root .nav #n0,#root .nav #n1{margin:7px 0 0}
+#root .tile,#root .tile.cv{aspect-ratio:4/5;height:auto}
+#root .tile img,#root .tile.cv img{height:100%;object-fit:cover}
+}
+.ct[hidden]{display:none}
+</style>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20fill='white'/%3E%3Crect%20x='26.8'%20y='10'%20width='21'%20height='21'%20fill='black'/%3E%3Crect%20x='16.3'%20y='33.7'%20width='21'%20height='21'%20fill='black'/%3E%3C/svg%3E">
 
 
@@ -254,7 +273,7 @@ input,[contenteditable]{cursor:text!important}
 <script>
 let D=null,D0=null;
 const R=document.getElementById('root');
-R.innerHTML=`<aside class="side"><div class="nav"><a href="#sobre" class="lg" aria-label="sobre mim"><img class="l1" src="images/logo-l1.svg" alt="Samuel Paiva"><img class="l2" src="images/logo-l2.svg" alt=""></a><a href="#projetos" id="n1"><i class="ar"></i><span class="r">projetos</span><span class="b">projetos</span></a></div><div id="sb"></div><div id="nx"></div></aside><main class="main" id="mn"></main><div class="bar" id="bar"></div><div id="toast"></div>`;
+R.innerHTML=`<aside class="side"><div class="nav"><a href="#inicio" class="lg" aria-label="página inicial"><img class="l1" src="images/logo-l1.svg" alt="Samuel Paiva"><img class="l2" src="images/logo-l2.svg" alt=""></a><a href="#sobre" id="n0"><span class="r">sobre mim</span><span class="b">sobre mim</span></a><a href="#projetos" id="n1"><i class="ar"></i><span class="r">projetos</span><span class="b">projetos</span></a></div><div id="sb"></div><div id="nx"></div></aside><main class="main" id="mn"></main><div class="bar" id="bar"></div><div id="toast"></div>`;
 R.insertAdjacentHTML('beforeend','<div class="ct" hidden><span>samuelpaiva.dsg@gmail.com</span><a href="https://www.instagram.com/sml_pv/" target="_blank" rel="noopener noreferrer">@sml_pv</a></div>');
 let edit=false,canEdit=false,dirty=false,cp=null,tm;
 const $=s=>R.querySelector(s);
@@ -311,6 +330,7 @@ function aboutHTML(ce){
 }
 function go(h){
   if(location.hash.slice(1)===h)return;
+  if(h==='inicio'&&route()[0]==='home')return;
   R.classList.remove('in');R.classList.add('out');
   const sbEl=$('#sb');if(sbEl){smoothCancel(sbEl);sbEl.scrollTop=0}
   setTimeout(()=>{location.hash=h},320);
@@ -321,7 +341,8 @@ function draw(anim=true){
   R.classList.remove('in','out');
   R.classList.toggle('ed',edit);R.classList.toggle('home',r[0]==='home');R.classList.toggle('pp',r[0]==='p');R.classList.toggle('pr',r[0]==='proj');
   $('#n1').classList.toggle('on',r[0]==='proj'||r[0]==='p');
-  {const ce2=R.querySelector('.ct');if(ce2)ce2.hidden=!(r[0]==='home'||r[0]==='sobre')}
+  $('#n0').classList.toggle('on',r[0]==='sobre');R.classList.toggle('so',r[0]==='sobre');
+  {const ce2=R.querySelector('.ct');if(ce2)ce2.hidden=(r[0]==='p')}
   
   const ce=edit?' contenteditable="plaintext-only"':'';
   let sb='',mn='',nx='';
