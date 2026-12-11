@@ -57,6 +57,7 @@
    "meta": "Ano: 2025\nCliente: Projeto conceitual\nMateriais: Plástico, silicone, latão, acrílico\nDimensões: 6 x 6 x 5 cm",
    "imgs": [
     "images/fone-dotdotdot-1.jpg",
+    "images/img-mxid0mlq-wrl47.jpg",
     "images/fone-dotdotdot-2.jpg",
     "images/fone-dotdotdot-3.jpg",
     "images/fone-dotdotdot-4.jpg",
@@ -64,6 +65,7 @@
     "images/fone-dotdotdot-6.jpg"
    ],
    "cov": [
+    false,
     false,
     false,
     false,
