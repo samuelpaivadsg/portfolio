@@ -183,21 +183,19 @@
   {
    "id": "moveis-coworking",
    "name": "mobiliário metabólico",
-   "text": "Mobiliário e luminárias desenvolvidos para o projeto de coworking metabólico, na disciplina de Espaços Públicos do curso de Design da Fumec.\n\nSeguindo o conceito celular do espaço, as peças funcionam como organelas soltas no ambiente. As mesas redondas têm tampos translúcidos coloridos e as cadeiras, assentos em placas translúcidas em tons de bordô, verde e azul, apoiados em estruturas brancas com rodízios que permitem reorganizar o espaço conforme o uso.\n\nA família de luminárias retoma essa mesma linguagem. Placas translúcidas coloridas filtram a luz e espalham manchas de cor pelo ambiente, em pendentes, em uma luminária de parede e em uma luminária de mesa.\n\nTodos os móveis e luminárias foram projetados **exclusivamente para este projeto**, numa lógica de serem factíveis com os recursos da oficina da faculdade.",
+   "text": "Mobiliário e luminárias desenvolvidos para o projeto de coworking metabólico, na disciplina de Espaços Públicos do curso de Design da Fumec.\n\nSeguindo o conceito celular do espaço, as peças funcionam como organelas soltas no ambiente. As mesas redondas e as cadeiras possuem rodízios que permitem reorganizar o espaço conforme o uso.\n\nA família de luminárias retoma essa mesma linguagem. Placas translúcidas coloridas filtram a luz e espalham manchas de cor pelo ambiente, em pendentes, em uma luminária de parede e em uma luminária de mesa.\n\nTodos os móveis e luminárias foram projetados exclusivamente para este projeto, numa lógica de serem factíveis com os recursos da oficina da faculdade.",
    "meta": "Ano: 2025\nCliente: Projeto conceitual",
    "imgs": [
     "images/coworking-metabolico-10.jpg",
     "images/coworking-metabolico-11.jpg",
-    "images/coworking-metabolico-13.jpg",
-    "images/coworking-metabolico-15.jpg",
     "images/coworking-metabolico-14.jpg",
-    "images/coworking-metabolico-16.jpg",
     "images/coworking-metabolico-8.jpg",
+    "images/coworking-metabolico-13.jpg",
     "images/coworking-metabolico-9.jpg",
+    "images/coworking-metabolico-16.jpg",
     "images/coworking-metabolico-7.jpg"
    ],
    "cov": [
-    false,
     false,
     false,
     false,
